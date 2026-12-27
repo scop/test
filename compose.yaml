@@ -4,4 +4,4 @@ services:
   foo:
     image: golang:1.25.4@sha256:698183780de28062f4ef46f82a79ec0ae69d2d22f7b160cf69f71ea8d98bf25d
   quay-io-test:
-    image: quay.io/coreos/etcd:v3.6.6@sha256:ada20feeed647cb390831e12d544ff33713db0f19fa3de6989024753b14ba3d1
+    image: quay.io/coreos/etcd:v3.7.5@sha256:236778384702eb72ecdee0625ab335666d0f89f9324fcb3d1f8bbd3132621a9f
